@@ -32,7 +32,7 @@
   document.documentElement.setAttribute('data-theme', 'light');
 
   /* ================= HALAMAN / ROUTING ================= */
-  var PAGES = ['beranda', 'profil', 'learning-journey', 'pengalaman-s1', 'pengalaman-s2', 'karya-inovatif', 'refleksi-s1', 'refleksi-s2', 'refleksi-ppg', 'dokumentasi'];
+  var PAGES = ['beranda', 'panduan-penguji', 'profil', 'learning-journey', 'pengalaman-s1', 'pengalaman-s2', 'karya-inovatif', 'refleksi-s1', 'refleksi-s2', 'refleksi-ppg', 'dokumentasi'];
   var pageEls = $$('.page');
   var navLinks = $$('.nav-item[data-page], .nav-sub a[data-page]');
   var sidebar = $('#sidebar');
@@ -198,112 +198,123 @@
   var LEJ = {
     filosofi: {
       title: 'Filosofi Pendidikan & Pendidikan Nilai',
-      artifact: { label: 'Lihat / Unduh Artefak', url: '#' },
+      artifact: { label: 'Buka LK 2 Semester 1 (Bukti Artefak)', url: 'assets/dokumen/LK2-Refleksi-Semester-1.pdf' },
       blocks: [
         { icon: 'fa-link', heading: 'Connection (Keterhubungan)', html: ['Filosofi Pendidikan mengajarkan bahwa guru adalah pamong yang menuntun murid sesuai kodrat alam dan zamannya. Dalam konteks TJKT, saya belajar menempatkan teknologi sebagai alat untuk memerdekakan cara berpikir, bukan sekadar keterampilan teknis.'] },
         { icon: 'fa-triangle-exclamation', heading: 'Challenge (Tantangan)', html: ['Selama PPL, tantangannya adalah mengubah pembelajaran yang berorientasi hasil menjadi pengalaman yang bermakna. Murid tidak hanya menghafal perangkat, tetapi memahami mengapa sebuah jaringan dirancang dengan cara tertentu.'] },
         { icon: 'fa-lightbulb', heading: 'Concept (Konsep)', html: ['Konsep penting yang saya terapkan adalah guru sebagai teladan melalui sistem Among, memahami kodrat murid, serta menghubungkan materi dengan dunia nyata.'] },
-        { icon: 'fa-arrow-right-arrow-left', heading: 'Change (Perubahan)', html: ['Saya merancang pembelajaran yang lebih berpusat pada murid, memberi ruang eksplorasi saat praktik jaringan, menanamkan disiplin dan tanggung jawab, serta melakukan refleksi untuk memperbaiki kualitas pembelajaran.'] }
+        { icon: 'fa-arrow-right-arrow-left', heading: 'Change (Perubahan)', html: ['Saya merancang pembelajaran yang lebih berpusat pada murid, memberi ruang eksplorasi saat praktik jaringan, menanamkan disiplin dan tanggung jawab, serta melakukan refleksi untuk memperbaiki kualitas pembelajaran.'] },
+        { icon: 'fa-file-circle-check', heading: 'Bukti Artefak', evidence: true, html: ['Jurnal Refleksi Kritis pemikiran KHD (matriks komparasi pandangan lama &ldquo;kertas kosong&rdquo; vs &ldquo;garis samar-samar&rdquo;); Rancangan Strategi Pembelajaran Humanis; Modul Ajar kontekstual berbasis kearifan lokal (langkah berdiferensiasi dan rubrik asesmen autentik Gotong Royong &amp; Bernalar Kritis); LK Kasus Ali dan diskusi <i>Tug-of-War</i>.'] }
       ]
     },
     pemahaman: {
       title: 'Pemahaman Peserta Didik dan Pembelajarannya',
-      artifact: { label: 'Lihat / Unduh Artefak', url: '#' },
+      artifact: { label: 'Buka LK 2 Semester 1 (Bukti Artefak)', url: 'assets/dokumen/LK2-Refleksi-Semester-1.pdf' },
       blocks: [
         { icon: 'fa-link', heading: 'Connection (Keterhubungan)', html: ['Mata kuliah ini mengajarkan bahwa guru perlu mengenali karakteristik, kebutuhan, gaya belajar, dan kesiapan murid sebelum merancang pembelajaran. Setiap murid datang dengan pengalaman digital yang berbeda.'] },
         { icon: 'fa-triangle-exclamation', heading: 'Challenge (Tantangan)', html: ['Tantangannya adalah mengubah pembelajaran konfigurasi jaringan yang sebelumnya seragam menjadi pembelajaran yang lebih berdiferensiasi sesuai kebutuhan murid.'] },
         { icon: 'fa-lightbulb', heading: 'Concept (Konsep)', html: ['Konsep penting yang saya pelajari adalah asesmen diagnostik, pembelajaran berdiferensiasi, teori perkembangan peserta didik, dan pembelajaran kontekstual.'] },
-        { icon: 'fa-arrow-right-arrow-left', heading: 'Change (Perubahan)', html: ['Saya memetakan kemampuan awal murid, memberikan pendampingan bertahap, dan menggunakan simulasi untuk murid yang membutuhkan gambaran konkret sebelum bekerja dengan perangkat nyata.'] }
+        { icon: 'fa-arrow-right-arrow-left', heading: 'Change (Perubahan)', html: ['Saya memetakan kemampuan awal murid, memberikan pendampingan bertahap, dan menggunakan simulasi untuk murid yang membutuhkan gambaran konkret sebelum bekerja dengan perangkat nyata.'] },
+        { icon: 'fa-file-circle-check', heading: 'Bukti Artefak', evidence: true, html: ['Laporan Asesmen &amp; Profiling Siswa (instrumen dan grafik distribusi gaya belajar Visual-Auditori-Kinestetik serta kesiapan kognitif); Modul Ajar berdiferensiasi (matriks diferensiasi proses: kelompok bimbingan penuh dan kelompok mandiri sesuai ZPD).'] }
       ]
     },
     'pembelajaran-dasar': {
       title: 'Pembelajaran Mendalam dan Asesmen Dasar',
-      artifact: { label: 'Lihat / Unduh Artefak', url: '#' },
+      artifact: { label: 'Buka LK 2 Semester 1 (Bukti Artefak)', url: 'assets/dokumen/LK2-Refleksi-Semester-1.pdf' },
       blocks: [
         { icon: 'fa-link', heading: 'Connection (Keterhubungan)', html: ['Pembelajaran mendalam menempatkan murid sebagai subjek aktif yang membangun pengetahuan melalui pengalaman, diskusi, pemecahan masalah, dan refleksi. Hal ini sangat relevan dengan pembelajaran jaringan yang menuntut pemahaman sebab-akibat.'] },
         { icon: 'fa-triangle-exclamation', heading: 'Challenge (Tantangan)', html: ['Tantangannya adalah mengubah pola demonstrasi-meniru saat praktik menjadi eksplorasi dan pemecahan masalah, terutama karena kemampuan awal murid berbeda-beda.'] },
         { icon: 'fa-lightbulb', heading: 'Concept (Konsep)', html: ['Konsep pentingnya adalah asesmen diagnostik, formatif, dan sumatif yang terencana, serta umpan balik yang membantu murid memperbaiki pemahaman.'] },
-        { icon: 'fa-arrow-right-arrow-left', heading: 'Change (Perubahan)', html: ['Saya memberi ruang kepada murid untuk menganalisis kesalahan konfigurasi, mencari penyebab, mencoba solusi, dan memperbaiki hasil. Asesmen menjadi bagian dari proses belajar, bukan hanya penilaian akhir.'] }
+        { icon: 'fa-arrow-right-arrow-left', heading: 'Change (Perubahan)', html: ['Saya memberi ruang kepada murid untuk menganalisis kesalahan konfigurasi, mencari penyebab, mencoba solusi, dan memperbaiki hasil. Asesmen menjadi bagian dari proses belajar, bukan hanya penilaian akhir.'] },
+        { icon: 'fa-file-circle-check', heading: 'Bukti Artefak', evidence: true, html: ['Rancangan Modul Ajar &amp; Asesmen berbasis UbD, elemen Perencanaan dan Pengalamatan Jaringan (Stage 2 <i>Assessment Evidence</i>: diagnostik, lembar observasi praktikum, proyek konfigurasi jaringan) dan rubrik unjuk kerja.'] }
       ]
     },
     'design-thinking': {
       title: 'Design Thinking',
-      artifact: { label: 'Lihat / Unduh Artefak', url: '#' },
+      artifact: { label: 'Buka LK 2 Semester 1 (Bukti Artefak)', url: 'assets/dokumen/LK2-Refleksi-Semester-1.pdf' },
       blocks: [
         { icon: 'fa-link', heading: 'Connection (Keterhubungan)', html: ['Design Thinking membantu saya memahami masalah pembelajaran sebelum menentukan solusi. Saya belajar membangun empati melalui observasi dan komunikasi dengan murid, bukan langsung menebak kebutuhan mereka.'] },
         { icon: 'fa-triangle-exclamation', heading: 'Challenge (Tantangan)', html: ['Tantangannya adalah mengubah kebiasaan menyelesaikan masalah secara langsung tanpa menganalisis akar permasalahan terlebih dahulu.'] },
         { icon: 'fa-lightbulb', heading: 'Concept (Konsep)', html: ['Saya mempelajari tahapan empathize, define, ideate, prototype, dan test untuk merancang pembelajaran secara kreatif dan reflektif.'] },
-        { icon: 'fa-arrow-right-arrow-left', heading: 'Change (Perubahan)', html: ['Saya mengidentifikasi kesulitan murid, merancang pendampingan bertahap, menguji media pembelajaran, lalu menyempurnakannya berdasarkan umpan balik.'] }
+        { icon: 'fa-arrow-right-arrow-left', heading: 'Change (Perubahan)', html: ['Saya mengidentifikasi kesulitan murid, merancang pendampingan bertahap, menguji media pembelajaran, lalu menyempurnakannya berdasarkan umpan balik.'] },
+        { icon: 'fa-file-circle-check', heading: 'Bukti Artefak', evidence: true, html: ['Empathy Map &amp; Peta Masalah peserta didik pada praktikum jaringan (bagian <i>Says-Thinks-Does-Feels</i> yang mengungkap kecemasan murid menghadapi baris perintah/CLI).'] }
       ]
     },
     growth: {
       title: 'Pola Pikir Bertumbuh (Growth Mindset)',
-      artifact: { label: 'Lihat / Unduh Artefak', url: '#' },
+      artifact: { label: 'Buka LK 2 Semester 1 (Bukti Artefak)', url: 'assets/dokumen/LK2-Refleksi-Semester-1.pdf' },
       blocks: [
         { icon: 'fa-link', heading: 'Connection (Keterhubungan)', html: ['Growth mindset melihat tantangan, kesalahan, dan proses belajar sebagai kesempatan untuk berkembang. Pola pikir ini penting bagi guru maupun murid.'] },
         { icon: 'fa-triangle-exclamation', heading: 'Challenge (Tantangan)', html: ['Selama PPL, tantangannya adalah mengubah cara pandang terhadap murid yang kesulitan praktik. Kesulitan bukan bukti rendahnya kemampuan, melainkan ruang untuk memberi dukungan yang tepat.'] },
         { icon: 'fa-lightbulb', heading: 'Concept (Konsep)', html: ['Perbedaan fixed dan growth mindset, peran usaha, strategi yang tepat, umpan balik, dan refleksi dalam perkembangan kemampuan.'] },
-        { icon: 'fa-arrow-right-arrow-left', heading: 'Change (Perubahan)', html: ['Saya memberi kesempatan murid mencoba kembali, mengapresiasi proses, dan membangun kelas yang aman untuk bertanya serta belajar dari kesalahan.'] }
+        { icon: 'fa-arrow-right-arrow-left', heading: 'Change (Perubahan)', html: ['Saya memberi kesempatan murid mencoba kembali, mengapresiasi proses, dan membangun kelas yang aman untuk bertanya serta belajar dari kesalahan.'] },
+        { icon: 'fa-file-circle-check', heading: 'Bukti Artefak', evidence: true, html: ['Peta Refleksi Diri &amp; <i>Process Feedback Plan</i> praktikum jaringan (perbandingan kalimat respons guru: pujian berbasis hasil menjadi pujian berbasis proses).'] }
       ]
     },
     'ppl-terbimbing': {
       title: 'Praktik Pengalaman Lapangan Terbimbing',
-      artifact: { label: 'Lihat / Unduh Artefak', url: '#' },
+      artifact: { label: 'Buka LK 2 Semester 1 (Bukti Artefak)', url: 'assets/dokumen/LK2-Refleksi-Semester-1.pdf' },
       blocks: [
         { icon: 'fa-link', heading: 'Connection (Keterhubungan)', html: ['PPL Terbimbing menjadi jembatan antara teori pedagogik dan praktik nyata di kelas. Saya belajar mengelola kelas, menerapkan model pembelajaran, dan berinteraksi dengan murid yang beragam.'] },
         { icon: 'fa-triangle-exclamation', heading: 'Challenge (Tantangan)', html: ['Dinamika kelas tidak selalu sesuai rencana modul ajar. Perbedaan konsentrasi dan kondisi murid menuntut fleksibilitas dalam menerapkan strategi.'] },
         { icon: 'fa-lightbulb', heading: 'Concept (Konsep)', html: ['Refleksi berkelanjutan, manajemen kelas yang konstruktif, dan kolaborasi dengan guru pamong serta rekan sejawat.'] },
-        { icon: 'fa-arrow-right-arrow-left', heading: 'Change (Perubahan)', html: ['Saya mengevaluasi proses mengajar, memperbaiki modul berdasarkan masukan, dan mendampingi murid selama praktik agar pembelajaran lebih efektif.'] }
+        { icon: 'fa-arrow-right-arrow-left', heading: 'Change (Perubahan)', html: ['Saya mengevaluasi proses mengajar, memperbaiki modul berdasarkan masukan, dan mendampingi murid selama praktik agar pembelajaran lebih efektif.'] },
+        { icon: 'fa-file-circle-check', heading: 'Bukti Artefak', evidence: true, html: ['Jurnal Refleksi Harian &amp; Lembar Observasi Praktik Mengajar PPL I (catatan manajemen waktu praktikum: terlambat di siklus I, lebih presisi di siklus II).'] }
       ]
     },
     pse: {
       title: 'Pembelajaran Sosial dan Emosional (PSE)',
-      artifact: { label: 'Lihat / Unduh Artefak', url: '#' },
+      artifact: { label: 'Buka LK 2 Semester 2 (Bukti Artefak)', url: 'assets/dokumen/LK2-Refleksi-Semester-2.pdf' },
       blocks: [
         { icon: 'fa-link', heading: 'Connection (Keterhubungan)', html: ['PSE menekankan kesejahteraan emosional guru dan murid sebagai kunci pembelajaran bermakna. Saya mengalaminya langsung saat mengajar di kelas XI TJKT 1 yang memiliki kebutuhan belajar beragam.'] },
         { icon: 'fa-triangle-exclamation', heading: 'Challenge (Tantangan)', html: ['Tantangannya adalah mengelola emosi dalam kelas dinamis serta membangun kelas yang inklusif bagi murid dengan latar belakang dan kebutuhan berbeda.'] },
         { icon: 'fa-lightbulb', heading: 'Concept (Konsep)', html: ['Lima kompetensi CASEL: self-awareness, self-management, social awareness, relationship skills, dan responsible decision-making. Konsep EMC2 menguatkan empati dan compassion.'] },
-        { icon: 'fa-arrow-right-arrow-left', heading: 'Change (Perubahan)', html: ['Saya mengintegrasikan PSE dalam rutinitas kelas, ice breaking, dan kesadaran diri di awal pembelajaran, serta memperlakukan setiap murid dengan manusiawi.'] }
+        { icon: 'fa-arrow-right-arrow-left', heading: 'Change (Perubahan)', html: ['Saya mengintegrasikan PSE dalam rutinitas kelas, ice breaking, dan kesadaran diri di awal pembelajaran, serta memperlakukan setiap murid dengan manusiawi.'] },
+        { icon: 'fa-file-circle-check', heading: 'Bukti Artefak', evidence: true, html: ['Video penerapan CASEL dan video penerapan EMC2 di kelas (momen interaksi dua arah guru-murid dan perubahan respons emosional murid).'] }
       ]
     },
     'asesmen-lanjut': {
       title: 'Pembelajaran Mendalam dan Asesmen Lanjut',
-      artifact: { label: 'Lihat / Unduh Artefak', url: '#' },
+      artifact: { label: 'Buka LK 2 Semester 2 (Bukti Artefak)', url: 'assets/dokumen/LK2-Refleksi-Semester-2.pdf' },
       blocks: [
         { icon: 'fa-link', heading: 'Connection (Keterhubungan)', html: ['Asesmen bukan hanya menilai hasil, tetapi menjadi bagian dari proses untuk meningkatkan kualitas pembelajaran.'] },
         { icon: 'fa-triangle-exclamation', heading: 'Challenge (Tantangan)', html: ['Merancang asesmen yang bervariasi dan mengolah data hasil belajar menjadi keputusan pedagogis yang tepat sasaran.'] },
         { icon: 'fa-lightbulb', heading: 'Concept (Konsep)', html: ['Asesmen berkelanjutan, analisis hasil belajar, serta pengayaan dan remedial berbasis data.'] },
-        { icon: 'fa-arrow-right-arrow-left', heading: 'Change (Perubahan)', html: ['Saya menyusun instrumen asesmen yang lebih beragam dan menganalisis hasil belajar pada akhir modul sebagai dasar perbaikan pembelajaran.'] }
+        { icon: 'fa-arrow-right-arrow-left', heading: 'Change (Perubahan)', html: ['Saya menyusun instrumen asesmen yang lebih beragam dan menganalisis hasil belajar pada akhir modul sebagai dasar perbaikan pembelajaran.'] },
+        { icon: 'fa-file-circle-check', heading: 'Bukti Artefak', evidence: true, html: ['Rancangan Modul Ajar TJKT berbasis DUP, elemen Perencanaan &amp; Pengalamatan Jaringan (diferensiasi konten: video tutorial, diagram, alat fisik; pilihan penilaian: presentasi, laporan, demonstrasi <i>troubleshooting</i>).'] }
       ]
     },
     kepemimpinan: {
       title: 'Proyek Kepemimpinan',
-      artifact: { label: 'Lihat / Unduh Artefak', url: '#' },
+      artifact: { label: 'Buka LK 2 Semester 2 (Bukti Artefak)', url: 'assets/dokumen/LK2-Refleksi-Semester-2.pdf' },
       blocks: [
         { icon: 'fa-link', heading: 'Connection (Keterhubungan)', html: ['Kepemimpinan pendidikan bukan sekadar jabatan, melainkan kemampuan menggerakkan orang lain menuju perubahan yang lebih baik dan berdampak.'] },
         { icon: 'fa-triangle-exclamation', heading: 'Challenge (Tantangan)', html: ['Merancang dan menjalankan proyek yang berdampak dalam keterbatasan waktu dan sumber daya.'] },
         { icon: 'fa-lightbulb', heading: 'Concept (Konsep)', html: ['Kepemimpinan melalui teladan, komunikasi, dan kolaborasi yang efektif dengan seluruh pemangku kepentingan sekolah.'] },
-        { icon: 'fa-arrow-right-arrow-left', heading: 'Change (Perubahan)', html: ['Saya belajar memimpin proyek, mendokumentasikan pelaksanaan dan dampaknya, serta membangun kolaborasi yang efektif.'] }
+        { icon: 'fa-arrow-right-arrow-left', heading: 'Change (Perubahan)', html: ['Saya belajar memimpin proyek, mendokumentasikan pelaksanaan dan dampaknya, serta membangun kolaborasi yang efektif.'] },
+        { icon: 'fa-file-circle-check', heading: 'Bukti Artefak', evidence: true, html: ['Proposal &amp; <i>Plan of Action</i> Projek Kepemimpinan (perencanaan dan kolaborasi dengan sekolah); Laporan Akhir Projek (indikator keberhasilan dan lembar refleksi diri).'] }
       ]
     },
     edupreneurship: {
       title: 'Edupreneurship',
-      artifact: { label: 'Lihat / Unduh Artefak', url: '#' },
+      artifact: { label: 'Buka LK 2 Semester 2 (Bukti Artefak)', url: 'assets/dokumen/LK2-Refleksi-Semester-2.pdf' },
       blocks: [
         { icon: 'fa-link', heading: 'Connection (Keterhubungan)', html: ['Guru perlu berinovasi dan menciptakan nilai bagi pembelajaran maupun pengembangan dirinya.'] },
         { icon: 'fa-triangle-exclamation', heading: 'Challenge (Tantangan)', html: ['Mengubah pola pikir agar berani mencoba dan menciptakan peluang bernilai dari keterbatasan yang ada di sekolah.'] },
         { icon: 'fa-lightbulb', heading: 'Concept (Konsep)', html: ['Jiwa kewirausahaan sebagai penguatan keterampilan abad 21: kreativitas, kemandirian, dan inisiatif.'] },
-        { icon: 'fa-arrow-right-arrow-left', heading: 'Change (Perubahan)', html: ['Saya merancang konsep proyek edupreneurship yang dapat memperkuat keterampilan murid dan memberi nilai bagi lingkungan sekolah.'] }
+        { icon: 'fa-arrow-right-arrow-left', heading: 'Change (Perubahan)', html: ['Saya merancang konsep proyek edupreneurship yang dapat memperkuat keterampilan murid dan memberi nilai bagi lingkungan sekolah.'] },
+        { icon: 'fa-file-circle-check', heading: 'Bukti Artefak', evidence: true, html: ['Business Model Canvas &ldquo;TJKT NetCare: Layanan Instalasi &amp; Perawatan Jaringan Komputer Sekolah Mitra&rdquo; (penawaran jasa instalasi dan <i>troubleshooting</i> bergaransi); Modul Ajar berbasis TeFa materi instalasi jaringan lokal dan nirkabel.'] }
       ]
     },
     'ppl-mandiri': {
       title: 'Praktik Pengalaman Lapangan Mandiri',
-      artifact: { label: 'Lihat / Unduh Artefak', url: '#' },
+      artifact: { label: 'Buka LK 2 Semester 2 (Bukti Artefak)', url: 'assets/dokumen/LK2-Refleksi-Semester-2.pdf' },
       blocks: [
         { icon: 'fa-link', heading: 'Connection (Keterhubungan)', html: ['PPL Mandiri menjadi puncak pengalaman untuk melaksanakan pembelajaran secara penuh, dari perencanaan hingga evaluasi.'] },
         { icon: 'fa-triangle-exclamation', heading: 'Challenge (Tantangan)', html: ['Mengasah kemandirian, manajemen kelas yang kompleks, dan pengambilan keputusan pedagogis tanpa pendampingan penuh.'] },
         { icon: 'fa-lightbulb', heading: 'Concept (Konsep)', html: ['Perencanaan pembelajaran yang utuh, pelaksanaan yang adaptif, dan evaluasi yang berkelanjutan.'] },
-        { icon: 'fa-arrow-right-arrow-left', heading: 'Change (Perubahan)', html: ['Saya mampu mengelola pembelajaran secara mandiri dan menghasilkan perangkat ajar utuh, mulai dari modul ajar, LKPD, video mengajar, hingga instrumen penilaian.'] }
+        { icon: 'fa-arrow-right-arrow-left', heading: 'Change (Perubahan)', html: ['Saya mampu mengelola pembelajaran secara mandiri dan menghasilkan perangkat ajar utuh, mulai dari modul ajar, LKPD, video mengajar, hingga instrumen penilaian.'] },
+        { icon: 'fa-file-circle-check', heading: 'Bukti Artefak', evidence: true, html: ['Laporan PTK &ldquo;Peningkatan Pemahaman dalam Mengoperasikan Sistem Operasi Jaringan Berbasis CUI&rdquo; (catatan perubahan strategi <i>scaffolding</i> yang meningkatkan kepercayaan diri murid saat uji praktik); video praktik mengajar mandiri dan jurnal refleksi PTK siklus I &amp; II.'] }
       ]
     }
   };
@@ -318,7 +329,7 @@
     if (!data || !modal) return;
     modalTitle.textContent = data.title;
     modalBody.innerHTML = data.blocks.map(function (b) {
-      return '<div class="c4">' +
+      return '<div class="c4' + (b.evidence ? ' evidence' : '') + '">' +
         '<h4 class="c4-head"><span class="c4-icon"><i class="fa-solid ' + b.icon + '"></i></span>' + escapeHtml(b.heading) + '</h4>' +
         b.html.map(function (p) { return '<p>' + p + '</p>'; }).join('') +
         '</div>';
