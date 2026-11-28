@@ -30,3 +30,10 @@
 .rk-aspek { display: inline-block; font-size: .72rem; letter-spacing: .12em; font-weight: 700; color: #b0646d; text-transform: uppercase; }
 
 .c4.evidence { background: rgba(217, 160, 91, 0.12); border-radius: var(--radius-sm); padding: 12px 14px; }
+
+/* Baris logo lembaga di Beranda */
+.hero-logos { display: inline-flex; align-items: center; gap: 14px; padding: 8px 16px; margin-bottom: 18px;
+  background: #fff; border: 1px solid var(--line); border-radius: 16px; box-shadow: var(--shadow-sm); }
+.hero-logos img { height: 52px; width: auto; display: block; object-fit: contain; }
+.hero-logos img.wide { height: 46px; }
+@media (max-width: 560px) { .hero-logos { gap: 10px; padding: 6px 12px; } .hero-logos img { height: 40px; } .hero-logos img.wide { height: 34px; } }
