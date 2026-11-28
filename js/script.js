@@ -32,7 +32,7 @@
   document.documentElement.setAttribute('data-theme', 'light');
 
   /* ================= HALAMAN / ROUTING ================= */
-  var PAGES = ['beranda', 'panduan-penguji', 'profil', 'learning-journey', 'pengalaman-s1', 'pengalaman-s2', 'karya-inovatif', 'refleksi-s1', 'refleksi-s2', 'refleksi-ppg', 'dokumentasi'];
+  var PAGES = ['beranda', 'profil', 'learning-journey', 'pengalaman-s1', 'pengalaman-s2', 'karya-inovatif', 'refleksi-s1', 'refleksi-s2', 'refleksi-ppg', 'dokumentasi'];
   var pageEls = $$('.page');
   var navLinks = $$('.nav-item[data-page], .nav-sub a[data-page]');
   var sidebar = $('#sidebar');
@@ -204,7 +204,7 @@
         { icon: 'fa-triangle-exclamation', heading: 'Challenge (Tantangan)', html: ['Selama PPL, tantangannya adalah mengubah pembelajaran yang berorientasi hasil menjadi pengalaman yang bermakna. Murid tidak hanya menghafal perangkat, tetapi memahami mengapa sebuah jaringan dirancang dengan cara tertentu.'] },
         { icon: 'fa-lightbulb', heading: 'Concept (Konsep)', html: ['Konsep penting yang saya terapkan adalah guru sebagai teladan melalui sistem Among, memahami kodrat murid, serta menghubungkan materi dengan dunia nyata.'] },
         { icon: 'fa-arrow-right-arrow-left', heading: 'Change (Perubahan)', html: ['Saya merancang pembelajaran yang lebih berpusat pada murid, memberi ruang eksplorasi saat praktik jaringan, menanamkan disiplin dan tanggung jawab, serta melakukan refleksi untuk memperbaiki kualitas pembelajaran.'] },
-        { icon: 'fa-file-circle-check', heading: 'Bukti Artefak', evidence: true, html: ['Jurnal Refleksi Kritis pemikiran KHD (matriks komparasi pandangan lama &ldquo;kertas kosong&rdquo; vs &ldquo;garis samar-samar&rdquo;); Rancangan Strategi Pembelajaran Humanis; Modul Ajar kontekstual berbasis kearifan lokal (langkah berdiferensiasi dan rubrik asesmen autentik Gotong Royong &amp; Bernalar Kritis); LK Kasus Ali dan diskusi <i>Tug-of-War</i>.'] }
+        { icon: 'fa-file-circle-check', heading: 'Bukti Artefak', evidence: true, html: ['Jurnal Refleksi Kritis pemikiran KHD (matriks komparasi pandangan lama &ldquo;kertas kosong&rdquo; vs &ldquo;garis samar-samar&rdquo;); Rancangan Strategi Pembelajaran Humanis; Modul Ajar kontekstual berbasis kearifan lokal (langkah berdiferensiasi dan instrumen asesmen autentik Gotong Royong &amp; Bernalar Kritis); LK Kasus Ali dan diskusi <i>Tug-of-War</i>.'] }
       ]
     },
     pemahaman: {
@@ -226,7 +226,7 @@
         { icon: 'fa-triangle-exclamation', heading: 'Challenge (Tantangan)', html: ['Tantangannya adalah mengubah pola demonstrasi-meniru saat praktik menjadi eksplorasi dan pemecahan masalah, terutama karena kemampuan awal murid berbeda-beda.'] },
         { icon: 'fa-lightbulb', heading: 'Concept (Konsep)', html: ['Konsep pentingnya adalah asesmen diagnostik, formatif, dan sumatif yang terencana, serta umpan balik yang membantu murid memperbaiki pemahaman.'] },
         { icon: 'fa-arrow-right-arrow-left', heading: 'Change (Perubahan)', html: ['Saya memberi ruang kepada murid untuk menganalisis kesalahan konfigurasi, mencari penyebab, mencoba solusi, dan memperbaiki hasil. Asesmen menjadi bagian dari proses belajar, bukan hanya penilaian akhir.'] },
-        { icon: 'fa-file-circle-check', heading: 'Bukti Artefak', evidence: true, html: ['Rancangan Modul Ajar &amp; Asesmen berbasis UbD, elemen Perencanaan dan Pengalamatan Jaringan (Stage 2 <i>Assessment Evidence</i>: diagnostik, lembar observasi praktikum, proyek konfigurasi jaringan) dan rubrik unjuk kerja.'] }
+        { icon: 'fa-file-circle-check', heading: 'Bukti Artefak', evidence: true, html: ['Rancangan Modul Ajar &amp; Asesmen berbasis UbD, elemen Perencanaan dan Pengalamatan Jaringan (Stage 2 <i>Assessment Evidence</i>: diagnostik, lembar observasi praktikum, proyek konfigurasi jaringan) dan lembar penilaian unjuk kerja.'] }
       ]
     },
     'design-thinking': {
@@ -408,13 +408,12 @@
   if (lightbox) lightbox.addEventListener('click', function (e) { if (e.target === lightbox || e.target.classList.contains('lb-figure')) closeLightbox(); });
 
   /* ================= GALERI ================= */
-  var galleryGrid = $('#galleryGrid');
-  if (galleryGrid) {
+  $$('.gallery-grid').forEach(function (galleryGrid) {
     galleryGrid.addEventListener('click', function (e) {
       var item = e.target.closest('.gallery-item');
       if (!item) return;
       if (item.classList.contains('is-empty')) {
-        toast('Tambahkan file ' + item.getAttribute('data-full').split('/').pop() + ' ke folder assets/galeri/.', 'fa-image');
+        
         return;
       }
       var available = $$('.gallery-item:not(.is-empty)', galleryGrid);
@@ -424,7 +423,7 @@
       var index = available.indexOf(item);
       openLightbox(items, index < 0 ? 0 : index);
     });
-  }
+  });
 
   /* ================= WIDE PHOTO ================= */
   $$('.wide-photo[data-full]').forEach(function (fig) {
@@ -451,7 +450,7 @@
       var item = e.target.closest('.proof-slot');
       if (!item) return;
       if (item.classList.contains('is-empty')) {
-        toast('Tambahkan file ' + item.getAttribute('data-full').split('/').pop() + ' ke folder assets/galeri/.', 'fa-image');
+        
         return;
       }
       var available = $$('.proof-slot:not(.is-empty)', proofShowcase);
